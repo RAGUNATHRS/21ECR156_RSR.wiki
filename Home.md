@@ -4,4 +4,13 @@ Welcome to the 21ECR156_RSR wiki!
 creeate new folder in the any drive and open the folder ,then right click and open in  terminal 
 
 then enter the command git init
+
+init --> create new file(txt file) --> git add (filename) --> staging area --> git commit -m
+
 ![image](https://github.com/RAGUNATHRS/21ECR156_RSR/assets/99772858/53372ac8-f264-4272-b2b1-af6870d4da55)
+
+git add .  (dot specifies all the files )
+git -m (-m means message)
+then the files are stored in local repostries
+
+
