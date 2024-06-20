@@ -10,7 +10,13 @@ init --> create new file(txt file) --> git add (filename) --> staging area --> g
 ![image](https://github.com/RAGUNATHRS/21ECR156_RSR/assets/99772858/53372ac8-f264-4272-b2b1-af6870d4da55)
 
 git add .  (dot specifies all the files )
+git config --global user.name "RAGUNATHRS"
+git config --global user.name "ragunathrs2003@gmail.com"
+
+git commit
 git -m (-m means message)
 then the files are stored in local repostries
+![image](https://github.com/RAGUNATHRS/21ECR156_RSR/assets/99772858/23f408cf-bb98-4a0d-814f-1fcf9b8a16e9)
+
 
 
