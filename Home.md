@@ -11,6 +11,8 @@ init --> create new file(txt file) --> git add (filename) --> staging area --> g
 
 git add .  (dot specifies all the files )
 git config --global user.name "RAGUNATHRS"
+
+
 git config --global user.name "ragunathrs2003@gmail.com"
 
 git commit
