@@ -5,15 +5,23 @@ creeate new folder in the any drive and open the folder ,then right click and op
 
 then enter the command git init
 
-init --> create new file(txt file) --> git add (filename) --> staging area --> git commit -m
+init --> create new file(txt file) --> git add (filename) --> staging area --> git commit -m --> git push
 
 ![image](https://github.com/RAGUNATHRS/21ECR156_RSR/assets/99772858/53372ac8-f264-4272-b2b1-af6870d4da55)
 
 git add .  (dot specifies all the files )
+
 git config --global user.name "RAGUNATHRS"
 
 
 git config --global user.name "ragunathrs2003@gmail.com"
+
+
+![image](https://github.com/RAGUNATHRS/21ECR156_RSR/assets/99772858/f1bc5f44-3f64-4f67-ad60-0afb4c725376)
+
+
+![image](https://github.com/RAGUNATHRS/21ECR156_RSR/assets/99772858/e236a647-da4a-419d-9079-8cede6fc999a)
+
 
 git commit
 git -m (-m means message)
