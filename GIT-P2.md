@@ -8,4 +8,10 @@ git status --< status of the repository
 
 Branch protection rules 
 
-1 --> open settings in github repository --> select Branches --> classic Branch protection rules  --> enable pull request before pushing
+1 --> open settings in github repository --> select Branches --> classic Branch protection rules  --> enable pull request before pushing 
+
+git branch
+* main
+PS R:\git-rsr> git checkout -b dept-branch
+Switched to a new branch 'dept-branch'
+PS R:\git-rsr> git branch
