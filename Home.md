@@ -5,7 +5,7 @@ creeate new folder in the any drive and open the folder ,then right click and op
 
 then enter the command git init
 
-init --> create new file(txt file) --> git add (filename) --> staging area --> git commit -m --> git push
+init --> create new file(txt file) --> git add (filename) --> staging area --> git commit -m --> git push orgin main
 
 ![image](https://github.com/RAGUNATHRS/21ECR156_RSR/assets/99772858/53372ac8-f264-4272-b2b1-af6870d4da55)
 
